@@ -1,0 +1,4 @@
+r,chunk_copies,overhead,survive_1_failure,survive_2_failures
+1,64,1.0,0.0,0.0
+2,128,2.0,1.0,0.0
+3,192,3.0,1.0,1.0
